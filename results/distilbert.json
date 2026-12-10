@@ -1,0 +1,11 @@
+{
+  "model": "DistilBERT",
+  "accuracy": 0.986,
+  "precision": 0.9783464566929134,
+  "recall": 0.994,
+  "f1": 0.9861111111111112,
+  "params_M": 66.95501,
+  "size_mb": 267.83256,
+  "train_time_s": 407.69993114471436,
+  "inference_ms_per_sample": 2.9648281633853912
+}

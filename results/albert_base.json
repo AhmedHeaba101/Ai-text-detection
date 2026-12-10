@@ -1,0 +1,11 @@
+{
+  "model": "ALBERT-base",
+  "accuracy": 0.993,
+  "precision": 0.9959758551307847,
+  "recall": 0.99,
+  "f1": 0.9929789368104313,
+  "params_M": 11.685122,
+  "size_mb": 46.743912,
+  "train_time_s": 969.3675172328949,
+  "inference_ms_per_sample": 7.348508574068546
+}

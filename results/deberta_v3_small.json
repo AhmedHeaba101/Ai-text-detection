@@ -1,0 +1,11 @@
+{
+  "model": "DeBERTa-v3-small",
+  "accuracy": 0.992,
+  "precision": 0.989065606361829,
+  "recall": 0.995,
+  "f1": 0.9920239282153539,
+  "params_M": 141.89645,
+  "size_mb": 567.598552,
+  "train_time_s": 1796.3608710765839,
+  "inference_ms_per_sample": 13.50875198841095
+}
