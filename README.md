@@ -80,16 +80,16 @@ LIME examples (correct and wrong predictions) are inside every model notebook (0
 
 LoRA trains 0.11% of the parameters and its adapter is 946x smaller than the full model file, with an F1 change of \-0.0179. Inference time is not faster because the adapter is applied on top of the base model.
 
-- **Quantization** (`notebooks/08_bonus_quantization.ipynb`):
+- - **Quantization** (`notebooks/08_bonus_quantization.ipynb`): dynamic INT8 quantization of the Linear layers, evaluated on CPU with 300 test texts (157 Human / 143 AI).
 
-Model quantized: `albert_base` (dynamic INT8 on Linear layers, evaluated on 300 test texts on CPU).
+| Model | Version | Accuracy | F1 | CPU inference (ms/sample) | Size (MB) |
+|---|---|---|---|---|---|
+| DistilBERT | FP32 original | 0.9833 | 0.9828 | 299.4 | 267.9 |
+| DistilBERT | INT8 quantized | 0.9767 | 0.9761 | 212.3 | 138.7 |
 
-| Version | Accuracy | F1 | CPU inference (ms/sample) | Size (MB) |
-| :---- | :---- | :---- | :---- | :---- |
-| FP32 original | 0.9967 | 0.9965 | 1343.6 | 46.8 |
-| INT8 quantized | 0.4767 | 0.6456 | 876.5 | 23.5 |
+The INT8 model is 48.2% smaller and 1.41x faster on CPU, with an F1 change of -0.0067 (7 instead of 5 Human texts misclassified as AI; predictions agree on 99.33% of the 300 texts). Timing is a single run on a shared Colab CPU, so it is only indicative.
 
-Size reduced by 49.8%, speed ratio 1.53x, F1 change \-0.3509.
+Our first attempt used ALBERT-base: its INT8 version collapsed (accuracy 0.4767, F1 0.6456, i.e. it predicted AI for every text), so ALBERT is not a suitable candidate for dynamic quantization and we report DistilBERT instead.
 
 ## 7\. Repository structure
 
