@@ -1,0 +1,11 @@
+{
+  "model": "ELECTRA-small",
+  "accuracy": 0.9825,
+  "precision": 0.967992240543162,
+  "recall": 0.998,
+  "f1": 0.982767109798129,
+  "params_M": 13.549314,
+  "size_mb": 54.2212,
+  "train_time_s": 249.44477367401123,
+  "inference_ms_per_sample": 1.8231486901640892
+}
