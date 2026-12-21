@@ -137,6 +137,6 @@ Download :https\://drive.google.com/drive/folders/1wULU4WRDul1zOyOXPDa-r6Z5Baqy3
 
 \| zeyad gomaa \| zeyaadd \| ELECTRA-small, FastAPI , Gradio  \|
 
-\| Member 6 \| username6 \| DeBERTa-v3-small, LoRA, FastAPI, front end, GitHub \|
+\| Ahmed Ayman \| ahmmedaymaan5-bit \| DeBERTa-v3-small + SHAP + Documentation \|
 
 &nbsp;
