@@ -126,7 +126,8 @@ Download :https\://drive.google.com/drive/folders/1wULU4WRDul1zOyOXPDa-r6Z5Baqy3
 
 \| Name \| GitHub Username \| Role \|
 
-\| Member 1 \|  username1 \| BERT-base, hyperparameter documentation \|&nbsp;&nbsp;
+\| Zeiad Mohamed \|  zeiadm2222-sketch
+ \| DistilBERT + Data + Baseline \|&nbsp;&nbsp;
 
 \| Member 2 \| username2 \| BERT-base, hyperparameter documentation \|
 
