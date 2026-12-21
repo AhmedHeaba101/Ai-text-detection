@@ -126,15 +126,13 @@ Download :https\://drive.google.com/drive/folders/1wULU4WRDul1zOyOXPDa-r6Z5Baqy3
 
 \| Name \| GitHub Username \| Role \|
 
-\| Ahmed Ebrahim \| AhmedHeaba101  \| Data acquisition, preprocessing, baselines, DistilBERT \|&nbsp;&nbsp;
-
-
+\| Member 1 \|  username1 \| BERT-base, hyperparameter documentation \|&nbsp;&nbsp;
 
 \| Member 2 \| username2 \| BERT-base, hyperparameter documentation \|
 
 \| Ahmed Reda \| ahmedreda200006 \| RoBERTa-base, error analysis \|
 
-\| Member 4 \| username4 \| ALBERT-base, size / latency benchmarking \|
+\| Ahmed Ebrahim   \| AhmedHeaba101  \| ALBERT-base + Quantization + Frontend \|
 
 \| zeyad gomaa \| zeyaadd \| ELECTRA-small, FastAPI , Gradio  \|
 
