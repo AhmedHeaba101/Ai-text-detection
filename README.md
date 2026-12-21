@@ -128,13 +128,15 @@ Download :https\://drive.google.com/drive/folders/1wULU4WRDul1zOyOXPDa-r6Z5Baqy3
 
 \| Ahmed Ebrahim \| AhmedHeaba101  \| Data acquisition, preprocessing, baselines, DistilBERT \|&nbsp;&nbsp;
 
+\| zeyad gomaa \| zeyaadd \| ELECTRA-small, FastAPI , Gradio  \|
+
 \| Member 2 \| username2 \| BERT-base, hyperparameter documentation \|
 
 \| Member 3 \| username3 \| RoBERTa-base, error analysis \|
 
 \| Member 4 \| username4 \| ALBERT-base, size / latency benchmarking \|
 
-\| Member 5 \| username5 \| ELECTRA-small, explainability \|
+
 
 \| Member 6 \| username6 \| DeBERTa-v3-small, LoRA, FastAPI, front end, GitHub \|
 
