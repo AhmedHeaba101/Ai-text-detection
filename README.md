@@ -129,7 +129,7 @@ Download :https\://drive.google.com/drive/folders/1wULU4WRDul1zOyOXPDa-r6Z5Baqy3
 \| Zeiad Mohamed \|  zeiadm2222-sketch
  \| DistilBERT + Data + Baseline \|&nbsp;&nbsp;
 
-\| Member 2 \| username2 \| BERT-base, hyperparameter documentation \|
+\| Ahmed Nasser \| ahmed1nasserr \| BERT-base, LoRA \|
 
 \| Ahmed Reda \| ahmedreda200006 \| RoBERTa-base, error analysis \|
 
