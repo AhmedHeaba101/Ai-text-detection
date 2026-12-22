@@ -1,3 +1,0 @@
-method,trainable_params_M,size_mb,f1,train_time_s,inference_ms
-Full fine-tuning,141.8964,567.5986,0.992,1796.3609,13.5088
-"LoRA (r=8, alpha=16)",0.149,0.5997,0.9741,1257.5456,11.4621
